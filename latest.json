@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "Eerste versie.",
+  "pub_date": "2026-12-16T22:17:37Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/Sub7-web/onesight-updates/releases"
+    }
+  }
+}
