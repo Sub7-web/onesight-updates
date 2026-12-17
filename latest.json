@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "notes": "Kijkvenster tijdens het inlezen, namen van personen wijzigen, groepjes gezichten groot bekijken, nieuwe foto's vanzelf vinden, foto's rechtzetten, voortgangsvenster bij bijwerken en een controle van geheugen en schijfruimte vóór installeren.",
-  "pub_date": "2026-12-17T11:01:02Z",
+  "version": "1.0.3",
+  "notes": "Minder geheugengebruik tijdens het inlezen (de computer loopt niet meer vast), grote foto's via Windows verkleind lezen, inlezen start alleen met de knop, pauze blijft staan en toont de echte stand, afsluiten stopt echt, logboek openen werkt weer, gezicht omcirkelen en foto's naar de Prullenbak.",
+  "pub_date": "2026-12-17T15:32:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anFDQnJwYjd4dUp1TmJJYVRWQXRYZFl6T1FKVjhPeWkwb25FcDg3VmF5NXBDcFhLN3QyNTJIanRCSWw4aURoV1YzcDRWQUs0TGE5dVZQZ09UYjUzNkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA1MTgwCWZpbGU6T25lU2lnaHRfMS4wLjJfeDY0LXNldHVwLmV4ZQpNQ2xvenpNcEFmelk2TmpwNU9URWF0YUdpS0lrS2V1VDlqelpQS1N2S0VHelp1bWgxMG9wRjlWc1FsbmYxZWdrVWV4a2prUCtteEtLQnpYZW1RYW9Ddz09Cg==",
-      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.2/OneSight_1.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anZTSTNmU0oyNHczUkU5V01hY1RRRnJBaTVSc0J6cm5RZlp5eTc4cmN2Z1JyZG9aQ3ZwWUt1Uk1saGJmVGtkcnpXWU9lR3dNVCtqSGNERGhHOFZRT2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIxNDM5CWZpbGU6T25lU2lnaHRfMS4wLjNfeDY0LXNldHVwLmV4ZQpyZmxXK2VoMXh0NnVtZGhpUVRHMjdtY0xTbEVOUng1ZG9BVnpJQm9VTmtxZzN6dE84bjQvMURsVVZEdGJvK20vOU5oSnBER3lHK2t3R29CTkN4U0pCQT09Cg==",
+      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.3/OneSight_1.0.3_x64-setup.exe"
     }
   }
 }
