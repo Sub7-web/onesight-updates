@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "Eerste versie.",
-  "pub_date": "2026-12-16T22:17:37Z",
+  "version": "1.0.1",
+  "notes": "Hele schijven inlezen (systeemmappen en kleine plaatjes worden overgeslagen), omcirkel iets op een foto om erop te zoeken, inzoomen met het muiswiel, bronfoto en juiste percentages bij zoeken op foto, overzicht van onleesbare bestanden en een knop Over OneSight.",
+  "pub_date": "2026-12-17T08:47:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "",
-      "url": "https://github.com/Sub7-web/onesight-updates/releases"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anY0VUdUaUVaSEZzM0xJSFBiTzVsZkdDZW1vTDhmQ1lSS1FDNStzbC9jTUE0bmVRaS9od1QzdzhJR3JWcjVMY0lTWUNCazd3SWg1c2p2VUYwTElJdkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2NjgxCWZpbGU6T25lU2lnaHRfMS4wLjFfeDY0LXNldHVwLmV4ZQppQkZKVWp1d1Jpekl2MWp3YzluNllwR2VJR1UrSk54MVBURTBQUk1rbGpwUWVUR1lzYTFxeDFmOFRiYW5OcVMyTmVEYmN0UmFJUG80ajNKNmFOWThCQT09Cg==",
+      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.1/OneSight_1.0.1_x64-setup.exe"
     }
   }
 }
