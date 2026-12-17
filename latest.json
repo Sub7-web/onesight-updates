@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "Hele schijven inlezen (systeemmappen en kleine plaatjes worden overgeslagen), omcirkel iets op een foto om erop te zoeken, inzoomen met het muiswiel, bronfoto en juiste percentages bij zoeken op foto, overzicht van onleesbare bestanden en een knop Over OneSight.",
-  "pub_date": "2026-12-17T08:47:46Z",
+  "version": "1.0.2",
+  "notes": "Kijkvenster tijdens het inlezen, namen van personen wijzigen, groepjes gezichten groot bekijken, nieuwe foto's vanzelf vinden, foto's rechtzetten, voortgangsvenster bij bijwerken en een controle van geheugen en schijfruimte vóór installeren.",
+  "pub_date": "2026-12-17T11:01:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anY0VUdUaUVaSEZzM0xJSFBiTzVsZkdDZW1vTDhmQ1lSS1FDNStzbC9jTUE0bmVRaS9od1QzdzhJR3JWcjVMY0lTWUNCazd3SWg1c2p2VUYwTElJdkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY2NjgxCWZpbGU6T25lU2lnaHRfMS4wLjFfeDY0LXNldHVwLmV4ZQppQkZKVWp1d1Jpekl2MWp3YzluNllwR2VJR1UrSk54MVBURTBQUk1rbGpwUWVUR1lzYTFxeDFmOFRiYW5OcVMyTmVEYmN0UmFJUG80ajNKNmFOWThCQT09Cg==",
-      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.1/OneSight_1.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anFDQnJwYjd4dUp1TmJJYVRWQXRYZFl6T1FKVjhPeWkwb25FcDg3VmF5NXBDcFhLN3QyNTJIanRCSWw4aURoV1YzcDRWQUs0TGE5dVZQZ09UYjUzNkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA1MTgwCWZpbGU6T25lU2lnaHRfMS4wLjJfeDY0LXNldHVwLmV4ZQpNQ2xvenpNcEFmelk2TmpwNU9URWF0YUdpS0lrS2V1VDlqelpQS1N2S0VHelp1bWgxMG9wRjlWc1FsbmYxZWdrVWV4a2prUCtteEtLQnpYZW1RYW9Ddz09Cg==",
+      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.2/OneSight_1.0.2_x64-setup.exe"
     }
   }
 }
