@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "notes": "Minder geheugengebruik tijdens het inlezen (de computer loopt niet meer vast), grote foto's via Windows verkleind lezen, inlezen start alleen met de knop, pauze blijft staan en toont de echte stand, afsluiten stopt echt, logboek openen werkt weer, gezicht omcirkelen en foto's naar de Prullenbak.",
-  "pub_date": "2026-12-17T15:32:01Z",
+  "version": "1.0.4",
+  "notes": "Versie 1.0.4: OneSight gebruikt nooit meer de hele processor (Rustig/Normaal/Snel), leest externe USB-schijven voorzichtig, vangt een wegvallende schijf netjes op, herkent schijven ook als ze een andere letter krijgen, per map tonen/overslaan/submap inlezen, en de foto-bug in de Personengalerij is opgelost.",
+  "pub_date": "2026-12-18T12:40:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anZTSTNmU0oyNHczUkU5V01hY1RRRnJBaTVSc0J6cm5RZlp5eTc4cmN2Z1JyZG9aQ3ZwWUt1Uk1saGJmVGtkcnpXWU9lR3dNVCtqSGNERGhHOFZRT2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIxNDM5CWZpbGU6T25lU2lnaHRfMS4wLjNfeDY0LXNldHVwLmV4ZQpyZmxXK2VoMXh0NnVtZGhpUVRHMjdtY0xTbEVOUng1ZG9BVnpJQm9VTmtxZzN6dE84bjQvMURsVVZEdGJvK20vOU5oSnBER3lHK2t3R29CTkN4U0pCQT09Cg==",
-      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.3/OneSight_1.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anZGVGxGVUV4akIxNmNYUm5CZ25yMkFrdFVMWUkrb2hIUmtHUDhjRGpSeVJtenhUaDhObEIzdHU3K2VpcW9YbW5hUDVXUEs0djlGMitYZjd6ZkxKOHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk3NDk0CWZpbGU6T25lU2lnaHRfMS4wLjRfeDY0LXNldHVwLmV4ZQpSMnBWVlZLUlZ5emZPR1JnV3NjbkJGak1Mbmd3RGRBSEh6ckFxQVR3UXUzeFZDQTF0S2hNMEtCWFhYbzhPYlZXU3RDTXZpdWhaRnkrM2owRCtpc3pDUT09Cg==",
+      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.4/OneSight_1.0.4_x64-setup.exe"
     }
   }
 }
