@@ -1,11 +1,11 @@
 {
-  "version": "1.0.4",
-  "notes": "Versie 1.0.4: OneSight gebruikt nooit meer de hele processor (Rustig/Normaal/Snel), leest externe USB-schijven voorzichtig, vangt een wegvallende schijf netjes op, herkent schijven ook als ze een andere letter krijgen, per map tonen/overslaan/submap inlezen, en de foto-bug in de Personengalerij is opgelost.",
-  "pub_date": "2026-12-18T12:40:20Z",
+  "version": "1.0.5",
+  "notes": "Nieuw: stand Automatisch (rustig als je de pc gebruikt, snel als je weg bent), 8 talen, foto's per persoon exporteren, kleinere updates en duidelijkere schermen.",
+  "pub_date": "2026-12-20T22:58:48Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anZGVGxGVUV4akIxNmNYUm5CZ25yMkFrdFVMWUkrb2hIUmtHUDhjRGpSeVJtenhUaDhObEIzdHU3K2VpcW9YbW5hUDVXUEs0djlGMitYZjd6ZkxKOHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk3NDk0CWZpbGU6T25lU2lnaHRfMS4wLjRfeDY0LXNldHVwLmV4ZQpSMnBWVlZLUlZ5emZPR1JnV3NjbkJGak1Mbmd3RGRBSEh6ckFxQVR3UXUzeFZDQTF0S2hNMEtCWFhYbzhPYlZXU3RDTXZpdWhaRnkrM2owRCtpc3pDUT09Cg==",
-      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.4/OneSight_1.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anF6b0N1MFJvbHdGd3NlRWtLOGlRdDlYR1JMZmN3R0xubmgrYXIrTFVQY0d2dTg4YmJWY3JNY3pQbzJqczdEdW1RajFZUnZHQmVUdjNVUDBoTTFLZnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA3MTI4CWZpbGU6T25lU2lnaHRfMS4wLjVfeDY0LXNldHVwLmV4ZQpaODhGcVRDVWtQNUtEaDgrUjZDOUp2YmFWN0E5amFwcjRGd21UQlJKZVAyT2k4Z25oakJZdFBwRXU5b21UUktQV1Y1Z1o4NzQ2cHRnUW9oWUx0eDhDdz09Cg==",
+      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.5/OneSight_1.0.5_x64-setup.exe"
     }
   }
 }
