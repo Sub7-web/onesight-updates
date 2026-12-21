@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "notes": "Plaatjes horen altijd bij de goede foto, Uit archief bewaart namen en gezichten, Zoeken naar updates toont de uitkomst, inlezen toont wanneer de schijf even rust.",
-  "pub_date": "2026-12-21T10:11:49Z",
+  "version": "1.0.7",
+  "notes": "Exporteren naar een zelfgekozen map, foto's van personen samen exporteren, plaatjes bij personen kloppen weer, taalkeuze beter te vinden.",
+  "pub_date": "2026-12-21T15:23:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anNrOTdpT2tidS9pWDdLSHNXdVBWTjNjUlBDaDVQcyt4RVZHbjBGMnZVMEs3bWhBZ3RDMWQ5OVpSK2lXRzJ2Ry9Ic1N4REh0UGFZT29naU1DdExYL0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ3NjkwCWZpbGU6T25lU2lnaHRfMS4wLjZfeDY0LXNldHVwLmV4ZQpINUFxT282SlM0aEpVSVowY2NaRWxBQ2FmVUgreU50c09uODBsekMxQVg1U0Z2dUZIam0xanNKbHdZVEgrdDVXVVVpZHZOMHYvQ2ZHL3FkRXF2alZBZz09Cg==",
-      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.6/OneSight_1.0.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95am93VTdSL2tLdlNRb1JRZm5UWk5TcUxSbWlLR0FGMEphUFlmQVBkWHRoNllaQ0Y4TzNFZmI0SThNSjUyeXd5Um14SG1neXMvWkNLL2p5TTZ2Q0luUUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3ODg3CWZpbGU6T25lU2lnaHRfMS4wLjdfeDY0LXNldHVwLmV4ZQplRm1COE9tdFp1bHNNbkRzeXhKWlhheXFnOE90eWMySUxWMmVaTkp5TEZnVkY3cFdpMUtUUndXeW42Y1pzTHpyS295YUhoY0VUVThuMnhDU1gvNHZDZz09Cg==",
+      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.7/OneSight_1.0.7_x64-setup.exe"
     }
   }
 }
