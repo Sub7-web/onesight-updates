@@ -1,11 +1,11 @@
 {
-  "version": "1.0.5",
-  "notes": "Nieuw: stand Automatisch (rustig als je de pc gebruikt, snel als je weg bent), 8 talen, foto's per persoon exporteren, kleinere updates en duidelijkere schermen.",
-  "pub_date": "2026-12-20T22:58:48Z",
+  "version": "1.0.6",
+  "notes": "Plaatjes horen altijd bij de goede foto, Uit archief bewaart namen en gezichten, Zoeken naar updates toont de uitkomst, inlezen toont wanneer de schijf even rust.",
+  "pub_date": "2026-12-21T10:11:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anF6b0N1MFJvbHdGd3NlRWtLOGlRdDlYR1JMZmN3R0xubmgrYXIrTFVQY0d2dTg4YmJWY3JNY3pQbzJqczdEdW1RajFZUnZHQmVUdjNVUDBoTTFLZnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA3MTI4CWZpbGU6T25lU2lnaHRfMS4wLjVfeDY0LXNldHVwLmV4ZQpaODhGcVRDVWtQNUtEaDgrUjZDOUp2YmFWN0E5amFwcjRGd21UQlJKZVAyT2k4Z25oakJZdFBwRXU5b21UUktQV1Y1Z1o4NzQ2cHRnUW9oWUx0eDhDdz09Cg==",
-      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.5/OneSight_1.0.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXBZZUt1VE95anNrOTdpT2tidS9pWDdLSHNXdVBWTjNjUlBDaDVQcyt4RVZHbjBGMnZVMEs3bWhBZ3RDMWQ5OVpSK2lXRzJ2Ry9Ic1N4REh0UGFZT29naU1DdExYL0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ3NjkwCWZpbGU6T25lU2lnaHRfMS4wLjZfeDY0LXNldHVwLmV4ZQpINUFxT282SlM0aEpVSVowY2NaRWxBQ2FmVUgreU50c09uODBsekMxQVg1U0Z2dUZIam0xanNKbHdZVEgrdDVXVVVpZHZOMHYvQ2ZHL3FkRXF2alZBZz09Cg==",
+      "url": "https://github.com/Sub7-web/onesight-updates/releases/download/v1.0.6/OneSight_1.0.6_x64-setup.exe"
     }
   }
 }
